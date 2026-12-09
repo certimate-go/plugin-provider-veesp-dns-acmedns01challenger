@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "veesp-dns",
+  "access_provider_type": "veesp-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "veesp-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.veesp-dns.name",
+  "description": "ACME DNS-01 via Veesp."
+}

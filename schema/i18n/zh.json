@@ -1,0 +1,7 @@
+{
+  "plugin.veesp-dns.name": "Veesp",
+  "plugin.veesp-dns.description": "通过 Veesp 完成 ACME DNS-01 验证。",
+  "plugin.veesp-dns.access.username": "用户名",
+  "plugin.veesp-dns.access.password": "密码",
+  "plugin.veesp-dns.config.httpTimeout": "HTTP 超时"
+}

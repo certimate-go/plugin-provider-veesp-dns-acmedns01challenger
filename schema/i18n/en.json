@@ -1,0 +1,7 @@
+{
+  "plugin.veesp-dns.name": "Veesp",
+  "plugin.veesp-dns.description": "ACME DNS-01 via Veesp.",
+  "plugin.veesp-dns.access.username": "Username",
+  "plugin.veesp-dns.access.password": "Password",
+  "plugin.veesp-dns.config.httpTimeout": "API request timeout in seconds"
+}
